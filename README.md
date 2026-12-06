@@ -1,6 +1,6 @@
 # FitStreak — a paper-style fitness journal for students
 
-**Live app → [fitstreak-tawny.vercel.app](https://fitstreak-tawny.vercel.app)**
+**Live app → [fitstreak-tawny.vercel.app](https://fitstreak-tawny.vercel.app)** · **Source → [github.com/akyourowngames/fitstreak-iaib](https://github.com/akyourowngames/fitstreak-iaib)**
 
 FitStreak is a browser-based activity tracker built for the IAIB 2026 “FitStreak — Fitness and Activity Tracker” problem statement. Students log walks, cycles, sports and workouts; the app turns those entries into stamps, streaks, a weekly active-minutes goal and smart, date-aware notes. No login, no backend — everything lives in the browser.
 
