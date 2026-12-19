@@ -1,6 +1,6 @@
 from playwright.sync_api import sync_playwright, expect
 
-URL = "https://fitstreak-tawny.vercel.app"
+URL = "https://akyourowngames.github.io/fitstreak-iaib/"
 
 with sync_playwright() as p:
     browser = p.chromium.launch()

@@ -1,6 +1,6 @@
 # FitStreak — a paper-style fitness journal for students
 
-**Live app → [fitstreak-tawny.vercel.app](https://fitstreak-tawny.vercel.app)** · **Source → [github.com/akyourowngames/fitstreak-iaib](https://github.com/akyourowngames/fitstreak-iaib)**
+**Live app → [akyourowngames.github.io/fitstreak-iaib](https://akyourowngames.github.io/fitstreak-iaib/)** · **Source → [github.com/akyourowngames/fitstreak-iaib](https://github.com/akyourowngames/fitstreak-iaib)**
 
 FitStreak is a browser-based activity tracker built for the IAIB 2026 “FitStreak — Fitness and Activity Tracker” problem statement. Students log walks, cycles, sports and workouts; the app turns those entries into stamps, streaks, a weekly active-minutes goal and smart, date-aware notes. No login, no backend — everything lives in the browser.
 
@@ -98,7 +98,7 @@ Full list for the submission form:
 - **Playwright (Python)** — 19 automated end-to-end checks and README screenshots.
 - **Python 3.12** — test scripts.
 - **Node.js 24** + **npm** — tooling.
-- **Vercel** — hosting (static build).
+- **GitHub Pages** + **GitHub Actions** — hosting and automatic deploys on every push to `main`.
 - **No backend, database, auth service or analytics.**
 
 ## Run it locally
@@ -215,14 +215,16 @@ PASS  modal closes with Escape
 
 ## Deployment
 
-The app is a static site and is deployed on **Vercel**:
+The app is a static site deployed on **GitHub Pages** and redeployed automatically on every push to `main` by GitHub Actions (`.github/workflows/deploy.yml`):
 
 ```bash
-npm run build
-vercel deploy --prod        # or import the repo in the Vercel dashboard
+npm run build               # typecheck + static build into dist/
+# push to main -> workflow installs, builds and publishes dist/ to GitHub Pages
 ```
 
-Live: **https://fitstreak-tawny.vercel.app**
+The build uses a relative base (`base: './'` in `vite.config.ts`), so `dist/` also works on any static host or sub-path. You can publish manually with `gh-pages -d dist` or by uploading `dist/` anywhere.
+
+Live: **https://akyourowngames.github.io/fitstreak-iaib/**
 
 ## More screenshots
 
